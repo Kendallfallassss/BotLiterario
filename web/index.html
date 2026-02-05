@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Bot Literario</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="chat-container">
+    <div class="chat-header">
+        <h2> Bot Literario</h2>
+        <span>Preguntas basadas en libros TXT</span>
+    </div>
+
+    <div id="chat" class="chat-body">
+        <div class="bot-message">
+            Hola! Puedes hacer preguntas sobre los libros cargados.
+        </div>
+    </div>
+
+    <div class="chat-input">
+        <input 
+            type="text" 
+            id="question" 
+            placeholder="Escribe tu pregunta..."
+            onkeydown="handleKey(event)"
+        >
+        <button onclick="sendQuestion()">Enviar</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
